@@ -7,7 +7,7 @@
 <title>Forge Manufacturing ERP</title>
 <meta name="description" content="Forge is a manufacturing ERP for contract manufacturers moving off Excel, Word or an old ERP.">
 <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/site.css?v=20261109a">
+<link rel="stylesheet" href="../assets/site.css?v=20261224b">
 <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
@@ -37,10 +37,14 @@
       </div>
     </div>
     <div class="hero-visual">
-      <figure class="frame"><img src="../assets/img/forge-sales-order.png" width="1440" height="660" alt="Forge sales order with its line, linked job, and buttons to create a shipment or invoice."></figure>
-      <figure class="frame small"><img src="../assets/img/forge-job-schedule.png" width="1440" height="860" alt="Forge job schedule with one late job in red."></figure>
-      <span class="chip info" style="top:8%;right:-2%">Linked to its job</span>
-      <span class="chip warn" style="bottom:22%;right:6%">Late job flagged</span>
+      <figure class="frame fader" data-fader><div class="fader-stack">
+        <img src="../assets/img/forge-job-schedule.png" width="1600" height="1000" alt="Forge job schedule chart listing work orders with due dates and bars across a calendar, with late jobs in red.">
+        <img hidden data-src="../assets/img/forge-machine-board.png" width="1600" height="1000" alt="Forge machine scheduling board with a lane for each machine, grouped by type.">
+        <img hidden data-src="../assets/img/forge-ncr.png" width="1600" height="1000" alt="Forge nonconformance raised from a customer return, showing its record details and statement.">
+      </div></figure>
+      <figure class="frame small"><img src="../assets/img/forge-sales-order.png" width="1600" height="1000" alt="Forge sales order with its lines, linked jobs, and a button to create a shipment."></figure>
+      <span class="chip info" style="bottom:3%;left:22%">Linked to its job</span>
+      <span class="chip warn" style="top:8%;right:-2%">Late job flagged</span>
     </div>
   </div></section>
 
@@ -79,16 +83,16 @@
 
   <section class="alt"><div class="wrap">
     <div class="section-head"><h2>What Forge covers</h2></div>
-    <div class="grid three">
-      <div class="card"><h3>Quote to cash</h3><p>Quotes, orders, work orders, shipping, certificates of conformance and invoicing.</p></div>
-      <div class="card"><h3>Parts, BOMs and routings</h3><p>A part master with revisions, bills of materials and routings.</p></div>
-      <div class="card"><h3>Job costing</h3><p>See what a job actually cost, and compare it with the quote.</p></div>
-      <div class="card"><h3>Purchasing and inventory</h3><p>Purchasing, receiving and stock, with lot traceability.</p></div>
-      <div class="card"><h3>Ballooning and inspection</h3><p>Balloon your prints to capture characteristics, and inspect against inspection guide sheets (IGS).</p></div>
-      <div class="card"><h3>Quality</h3><p>NCR and CAPA, gages and calibration, and internal audits.</p></div>
-      <div class="card"><h3>Controlled documents and forms</h3><p>Review, approval and effectivity for documents, plus a form designer.</p></div>
-      <div class="card"><h3>Change control</h3><p>Engineering and document change notices, tracked through to close.</p></div>
-      <div class="card"><h3>Maintenance</h3><p>PM Tracker runs inside Forge as its maintenance module, with an app for your crew. <a href="../pm-tracker/">About PM Tracker</a></p></div>
+    <div class="bento">
+      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h11M4 12h16M4 17h8"/><path d="M17 4l3 3-3 3"/></svg></div><h3>Quote to cash</h3><p>Quotes, orders, work orders, shipping, certificates of conformance and invoicing.</p></div>
+      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg></div><h3>Parts, BOMs and routings</h3><p>A part master with revisions, bills of materials and routings.</p></div>
+      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/></svg></div><h3>Job costing</h3><p>See what a job actually cost, and compare it with the quote.</p></div>
+      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4v10l-9 4-9-4z"/><path d="M3 7l9 4 9-4M12 11v10"/></svg></div><h3>Purchasing and inventory</h3><p>Purchasing, receiving and stock, with lot traceability.</p></div>
+      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg></div><h3>Ballooning and inspection</h3><p>Balloon your prints to capture characteristics, and inspect against inspection guide sheets (IGS).</p></div>
+      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.4-3.4 8-8 9-4.6-1-8-4.6-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div><h3>Quality</h3><p>NCR and CAPA, gages and calibration, and internal audits.</p></div>
+      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h6l2 2h10v11H3z"/><path d="M8 14h8"/></svg></div><h3>Controlled documents and forms</h3><p>Review, approval and effectivity for documents, plus a form designer.</p></div>
+      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h13l-3-3M20 16H7l3 3"/></svg></div><h3>Change control</h3><p>Engineering and document change notices, tracked through to close.</p></div>
+      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6.5a4 4 0 0 0-5.3 5.3L4 17l3 3 5.2-5.2a4 4 0 0 0 5.3-5.3l-2.5 2.5-2.5-.5-.5-2.5z"/></svg></div><h3>Maintenance</h3><p>PM Tracker runs inside Forge as its maintenance module, with an app for your crew. <a href="../pm-tracker/">About PM Tracker</a></p></div>
     </div>
   </div></section>
 
@@ -107,24 +111,24 @@
     <div class="section-head"><h2>A look inside</h2></div>
     <div class="grid two" id="forge-shots">
       <figure class="shot" style="grid-column:1/-1">
-        <img src="../assets/img/forge-job-schedule.png" width="1440" height="860" loading="lazy" alt="Forge job schedule chart listing work orders with customers, due dates, status and bars across a calendar, with one late job in red.">
+        <img src="../assets/img/forge-job-schedule.png" width="1600" height="1000" loading="lazy" alt="Forge job schedule chart listing work orders with customers, due dates, status and bars across a calendar, with late jobs in red.">
         <figcaption>The job schedule flags late work and shows when each job must start. Sample data.</figcaption>
       </figure>
       <figure class="shot" style="grid-column:1/-1">
-        <img src="../assets/img/forge-machine-board.png" width="1440" height="880" loading="lazy" alt="Forge machine scheduling board with a lane for each machine, grouped by type, showing jobs planned across the week.">
+        <img src="../assets/img/forge-machine-board.png" width="1600" height="1000" loading="lazy" alt="Forge machine scheduling board with a lane for each machine, grouped by type, showing jobs planned across the week.">
         <figcaption>The machine board gives each machine a lane, ready to drag and approve. Sample data.</figcaption>
       </figure>
       <figure class="shot">
-        <img src="../assets/img/forge-sales-order.png" width="1440" height="660" loading="lazy" alt="Forge sales order with its line, linked job, and buttons to create a shipment or invoice.">
-        <figcaption>A sales order linked to its job, ready to ship and invoice. Sample data.</figcaption>
+        <img src="../assets/img/forge-sales-order.png" width="1600" height="1000" loading="lazy" alt="Forge sales order with its lines, linked jobs, and a button to create a shipment.">
+        <figcaption>A sales order with its lines and linked jobs, ready to ship. Sample data.</figcaption>
       </figure>
       <figure class="shot">
-        <img src="../assets/img/forge-routing.png" width="1280" height="1167" loading="lazy" alt="Forge routing for a hydraulic manifold assembly, showing six steps from kitting to final inspection.">
-        <figcaption>Routing with steps and inspections. Sample data.</figcaption>
+        <img src="../assets/img/forge-routing.png" width="1600" height="1000" loading="lazy" alt="Forge part master for a machined manifold body, with its routing steps from sawing blanks to finish milling.">
+        <figcaption>A part with its routing steps. Sample data.</figcaption>
       </figure>
       <figure class="shot" style="grid-column:1/-1">
-        <img src="../assets/img/forge-ncr-capa.png" width="1164" height="893" loading="lazy" alt="Forge nonconformance showing its linked CAPA with four open actions and future due dates, and the verification that closed the nonconformance.">
-        <figcaption>A nonconformance raised on Oct 27 and closed on Oct 29, with its CAPA still open. Sample data.</figcaption>
+        <img src="../assets/img/forge-ncr.png" width="1600" height="1000" loading="lazy" alt="Forge nonconformance raised from a customer return, showing its record details, the part, shipment and sales order it concerns, and the statement from the finder.">
+        <figcaption>A nonconformance raised from a customer return. Sample data.</figcaption>
       </figure>
     </div>
   </div></section>
@@ -165,7 +169,7 @@
   </div>
   <div class="foot-base"><span>© 2026 Forge and PM Tracker</span><span>Screens show sample data.</span></div>
 </div></footer>
-<script src="../assets/region.js?v=20261109a"></script>
-<script src="../assets/site.js?v=20261109a"></script>
+<script src="../assets/region.js?v=20261224b"></script>
+<script src="../assets/site.js?v=20261224b"></script>
 </body>
 </html>

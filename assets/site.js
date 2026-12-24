@@ -183,3 +183,54 @@ if (form) {
     }
   });
 }
+
+// Scroll reveal: sections fade up as they come into view. Skipped when the
+// visitor asks for reduced motion, and nothing is hidden without JavaScript.
+if ("IntersectionObserver" in window && matchMedia("(prefers-reduced-motion: no-preference)").matches) {
+  const targets = document.querySelectorAll(
+    "main section:not(.hero) .section-head, main section:not(.hero) .card, main section:not(.hero) .frame, " +
+    "main section:not(.hero) .shot, main section:not(.hero) .photo, main .steps li, main .tile, main .values > div, " +
+    "main .flow, main .compare, main .standards, main details, main .band h2"
+  );
+  const seen = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add("in");
+      seen.unobserve(entry.target);
+    });
+  }, { rootMargin: "0px 0px -8% 0px" });
+  targets.forEach((node) => {
+    if (node.closest(".reveal")) return; // a parent already fades in
+    const siblings = [...node.parentElement.children];
+    node.style.setProperty("--d", Math.min(siblings.indexOf(node), 4));
+    node.classList.add("reveal");
+    seen.observe(node);
+  });
+}
+
+// Hero crossfade: about 6 s per screen with a 1 s fade, paused on hover.
+// Reduced motion or no JavaScript: the first screen stays, the rest never load.
+document.querySelectorAll("[data-fader]").forEach((frame) => {
+  const slides = [...frame.querySelectorAll("img")];
+  if (slides.length < 2 || !matchMedia("(prefers-reduced-motion: no-preference)").matches) return;
+  const loadRest = () => slides.forEach((img) => {
+    if (img.dataset.src) { img.src = img.dataset.src; img.removeAttribute("data-src"); }
+    img.hidden = false;
+  });
+  slides.forEach((img, i) => { img.classList.toggle("on", i === 0); if (i) img.setAttribute("aria-hidden", "true"); });
+  frame.classList.add("fading");
+  if (document.readyState === "complete") loadRest(); else addEventListener("load", loadRest, { once: true });
+  let current = 0;
+  let paused = false;
+  frame.addEventListener("mouseenter", () => { paused = true; });
+  frame.addEventListener("mouseleave", () => { paused = false; });
+  setInterval(() => {
+    const next = slides[(current + 1) % slides.length];
+    if (paused || document.hidden || !next.complete || !next.naturalWidth) return;
+    slides[current].classList.remove("on");
+    slides[current].setAttribute("aria-hidden", "true");
+    next.classList.add("on");
+    next.removeAttribute("aria-hidden");
+    current = (current + 1) % slides.length;
+  }, 6000);
+});

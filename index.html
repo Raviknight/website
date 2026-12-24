@@ -7,7 +7,7 @@
 <title>Forge and PM Tracker</title>
 <meta name="description" content="Forge ERP and PM Tracker maintenance software for small manufacturers moving off paper, spreadsheets and old software.">
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/site.css?v=20261109a">
+<link rel="stylesheet" href="assets/site.css?v=20261224b">
 <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
@@ -42,7 +42,11 @@
       </div>
     </div>
     <div class="hero-visual">
-      <figure class="frame"><img src="assets/img/forge-job-schedule.png" width="1440" height="860" alt="Forge job schedule chart listing work orders with due dates and bars across a calendar, with one late job in red."></figure>
+      <figure class="frame fader" data-fader><div class="fader-stack">
+        <img src="assets/img/forge-job-schedule.png" width="1600" height="1000" alt="Forge job schedule chart listing work orders with due dates and bars across a calendar, with late jobs in red.">
+        <img hidden data-src="assets/img/forge-machine-board.png" width="1600" height="1000" alt="Forge machine scheduling board with a lane for each machine, grouped by type.">
+        <img hidden data-src="assets/img/forge-ncr.png" width="1600" height="1000" alt="Forge nonconformance raised from a customer return, showing its record details and statement.">
+      </div></figure>
       <figure class="frame small"><img src="assets/img/pm-dashboard.png" width="1440" height="800" alt="PM Tracker dashboard showing overdue tasks, machines on hold and work waiting for approval."></figure>
       <span class="chip warn" style="top:14%;right:-2%">Late job flagged</span>
       <span class="chip info" style="bottom:18%;right:4%">PM waiting for approval</span>
@@ -92,15 +96,15 @@
     </div>
     <div class="panel" role="tabpanel" id="p-schedule" aria-labelledby="t-schedule">
       <div><span class="tag">Forge</span><h3>Know which jobs will be late, before they are</h3><p>Forge plans each job back from its due date using your routing estimates, and shows what's going to be late.</p><a class="more" href="forge/">More about Forge</a></div>
-      <figure class="frame"><img src="assets/img/forge-job-schedule.png" width="1440" height="860" loading="lazy" alt="Forge job schedule with one late job in red."><figcaption>Sample data.</figcaption></figure>
+      <figure class="frame"><img src="assets/img/forge-job-schedule.png" width="1600" height="1000" loading="lazy" alt="Forge job schedule with late jobs in red."><figcaption>Sample data.</figcaption></figure>
     </div>
     <div class="panel" role="tabpanel" id="p-machines" aria-labelledby="t-machines">
       <div><span class="tag">Forge · Advanced Scheduling</span><h3>Give every machine a lane</h3><p>The machine board plans operations forward from now against machine capacity. Drag work where it fits, then approve the plan.</p><a class="more" href="forge/">More about Forge</a></div>
-      <figure class="frame"><img src="assets/img/forge-machine-board.png" width="1440" height="880" loading="lazy" alt="Forge machine scheduling board with a lane for each machine."><figcaption>Sample data.</figcaption></figure>
+      <figure class="frame"><img src="assets/img/forge-machine-board.png" width="1600" height="1000" loading="lazy" alt="Forge machine scheduling board with a lane for each machine."><figcaption>Sample data.</figcaption></figure>
     </div>
     <div class="panel" role="tabpanel" id="p-quality" aria-labelledby="t-quality">
       <div><span class="tag">Forge</span><h3>Close the nonconformance, keep the CAPA open</h3><p>An NCR links to its CAPA, so the part can be dispositioned in a day or two while the corrective actions run on their own dates.</p><a class="more" href="forge/">More about Forge</a></div>
-      <figure class="frame"><img src="assets/img/forge-ncr-capa.png" width="1164" height="893" loading="lazy" alt="Forge nonconformance with its linked CAPA and open actions."><figcaption>Sample data.</figcaption></figure>
+      <figure class="frame"><img src="assets/img/forge-ncr.png" width="1600" height="1000" loading="lazy" alt="Forge nonconformance raised from a customer return, showing its record details, concerns and statement."><figcaption>Sample data.</figcaption></figure>
     </div>
     <div class="panel" role="tabpanel" id="p-plan" aria-labelledby="t-plan">
       <div><span class="tag">PM Tracker Complete</span><h3>Plan the week by dragging PMs where they fit</h3><p>Supervisors move PMs between technicians and days. If nobody plans the week, PM Tracker schedules it and marks it as auto-scheduled.</p><a class="more" href="pm-tracker/">More about PM Tracker</a></div>
@@ -186,7 +190,7 @@
     <div class="section-head"><h2>What you can count on</h2></div>
     <div class="values">
       <div><strong>Your server</strong><span>Both products install on your own hardware. Your data and backups stay with you.</span></div>
-      <div><strong>Unlimited users</strong><span>On every PM Tracker plan, and unlimited operators on Forge's floor terminals.</span></div>
+      <div><strong>Unlimited users</strong><span>On every PM Tracker plan. Forge has <strong>unlimited clock-in terminals</strong> and unlimited operators: clock-in and job time on the floor never use a paid seat.</span></div>
       <div><strong>Published prices</strong><span>Check your cost on the pricing page before you talk to anyone.</span></div>
       <div><strong><span data-price="pm-free-months">6</span>-month trial</strong><span>A PM Tracker trial licence, as a gift, when you contact us.</span></div>
     </div>
@@ -234,6 +238,6 @@
   </div>
   <div class="foot-base"><span>© 2026 Forge and PM Tracker</span><span>Screens show sample data.</span></div>
 </div></footer>
-<script src="assets/site.js?v=20261109a"></script>
+<script src="assets/site.js?v=20261224b"></script>
 </body>
 </html>

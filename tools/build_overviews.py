@@ -87,7 +87,7 @@ PRODUCTS = {
             "Shops running on Excel and Word, where quotes, travelers and NCRs are separate files and the schedule depends on one person.",
             "Shops on an old ERP, with dated screens, workflows from years ago, and a team that keeps its own spreadsheets to get around them.",
         ],
-        "hero": ("forge-routing.png", "A routing with its steps and inspections."),
+        "hero": ("forge-routing.png", "A part with its routing steps."),
         "features": [
             ("Quote to cash", "Quotes, orders, work orders, shipping, certificates of conformance and invoicing."),
             ("Parts, BOMs and routings", "A part master with revisions, bills of materials and routings."),

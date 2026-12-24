@@ -7,7 +7,7 @@
 <title>PM Tracker Maintenance Software</title>
 <meta name="description" content="Move your PMs off paper and your records out of Excel. PM Tracker is a self-hosted maintenance system for regulated manufacturers.">
 <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/site.css?v=20261109a">
+<link rel="stylesheet" href="../assets/site.css?v=20261224b">
 <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
@@ -60,16 +60,16 @@
       </div>
       <figure class="photo"><img src="../assets/img/pm-technician.jpg" width="1200" height="896" loading="lazy" alt="A maintenance technician in gloves holding a tablet beside a machine's open control panel."></figure>
     </div>
-    <div class="grid three" style="margin-top:40px">
-      <div class="card"><h3>PMs and checklists</h3><p>Build reusable PM templates, with checklists for each task.</p></div>
-      <div class="card"><h3>Work orders</h3><p>Work saves as it goes, and supervisors approve it when it's done.</p></div>
-      <div class="card"><h3>Readings with limits</h3><p>Give a number check an upper and lower limit. A reading outside them turns red, and the limit is saved with the result.</p></div>
-      <div class="card"><h3>Repairs from failed checks</h3><p>A failed check offers a repair request that's already filled in. It's your call to send it, and the job can still be finished.</p></div>
-      <div class="card"><h3>Breakdown requests</h3><p>Report a breakdown, get it repaired, then send it for QA review.</p></div>
-      <div class="card"><h3>Machine holds</h3><p>Take a machine out of service when needed, and lift the hold when it's ready.</p></div>
-      <div class="card"><h3>Machine history and reports</h3><p>A printable history for each machine, plus reports on whether PMs are done on time and how your PM program is performing.</p></div>
-      <div class="card"><h3>Dashboard</h3><p>See what's overdue, which machines are on hold and what's waiting for approval.</p></div>
-      <div class="card"><h3>Notifications</h3><p>People hear about work waiting for them, and can set personal reminders.</p></div>
+    <div class="bento" style="margin-top:48px">
+      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12.5l2 2 4-4M8 17h5"/></svg></div><h3>PMs and checklists</h3><p>Build reusable PM templates, with checklists for each task.</p></div>
+      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 10h6M9 14h6M9 18h3"/></svg></div><h3>Work orders</h3><p>Work saves as it goes, and supervisors approve it when it's done.</p></div>
+      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 16a8 8 0 1 1 16 0"/><path d="M12 16l4-5"/><path d="M4 20h16"/></svg></div><h3>Readings with limits</h3><p>Give a number check an upper and lower limit. A reading outside them turns red, and the limit is saved with the result.</p></div>
+      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18h.01"/></svg></div><h3>Repairs from failed checks</h3><p>A failed check offers a repair request that's already filled in. It's your call to send it, and the job can still be finished.</p></div>
+      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></div><h3>Breakdown requests</h3><p>Report a breakdown, get it repaired, then send it for QA review.</p></div>
+      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 9v6M14 9v6"/></svg></div><h3>Machine holds</h3><p>Take a machine out of service when needed, and lift the hold when it's ready.</p></div>
+      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 7v5l3 2"/></svg></div><h3>Machine history and reports</h3><p>A printable history for each machine, plus reports on whether PMs are done on time and how your PM program is performing.</p></div>
+      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1.5"/><rect x="13" y="3" width="8" height="5" rx="1.5"/><rect x="13" y="10" width="8" height="11" rx="1.5"/><rect x="3" y="13" width="8" height="8" rx="1.5"/></svg></div><h3>Dashboard</h3><p>See what's overdue, which machines are on hold and what's waiting for approval.</p></div>
+      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 21h4"/></svg></div><h3>Notifications</h3><p>People hear about work waiting for them, and can set personal reminders.</p></div>
     </div>
     <h3 style="margin-top:32px">Also in Core</h3>
     <ul class="ticks">
@@ -83,13 +83,13 @@
 
   <section class="alt"><div class="wrap">
     <div class="section-head"><p class="eyebrow">Complete</p><h2>Plan the week, track your spares and see what it costs.</h2><p>Complete has everything in Core, plus these.</p></div>
-    <div class="grid three">
-      <div class="card"><h3>Drag-and-drop planning</h3><p>Supervisors pick up a PM and drop it where it fits, as the week changes, with each person's availability in view.</p></div>
-      <div class="card"><h3>Auto scheduling</h3><p>If nobody has planned the week, PM Tracker schedules the work and marks it as auto-scheduled, so you can tell it wasn't reviewed.</p></div>
-      <div class="card"><h3>Live board</h3><p>A wall display of work due, your team, machine availability and planned downtime. It refreshes by itself.</p></div>
-      <div class="card"><h3>Parts catalog and stock</h3><p>Pick parts from a catalog with stock levels. Stock comes off as parts are used, and low stock raises an alert.</p></div>
-      <div class="card"><h3>Cost and custom reports</h3><p>See what each machine's maintenance costs in labour and parts, over any dates, and build your own reports to share across the plant.</p></div>
-      <div class="card"><h3>Multiple sites</h3><p>Run more than one site in one system, and limit each person to the machines they look after.</p></div>
+    <div class="bento">
+      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 4v16"/><path d="M13 13h5M13 16h3"/></svg></div><h3>Drag-and-drop planning</h3><p>Supervisors pick up a PM and drop it where it fits, as the week changes, with each person's availability in view.</p></div>
+      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg></div><h3>Auto scheduling</h3><p>If nobody has planned the week, PM Tracker schedules the work and marks it as auto-scheduled, so you can tell it wasn't reviewed.</p></div>
+      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M7 12l3-3 2 2 4-4"/></svg></div><h3>Live board</h3><p>A wall display of work due, your team, machine availability and planned downtime. It refreshes by itself.</p></div>
+      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4v10l-9 4-9-4z"/><path d="M3 7l9 4 9-4M12 11v10"/></svg></div><h3>Parts catalog and stock</h3><p>Pick parts from a catalog with stock levels. Stock comes off as parts are used, and low stock raises an alert.</p></div>
+      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V4M4 20h16"/><path d="M8 16v-4M12 16V8M16 16v-6"/></svg></div><h3>Cost and custom reports</h3><p>See what each machine's maintenance costs in labour and parts, over any dates, and build your own reports to share across the plant.</p></div>
+      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6-5.2-6-10a6 6 0 0 1 12 0c0 4.8-6 10-6 10z"/><circle cx="12" cy="11" r="2"/></svg></div><h3>Multiple sites</h3><p>Run more than one site in one system, and limit each person to the machines they look after.</p></div>
     </div>
     <div class="grid two" style="margin-top:20px">
       <figure class="shot">
@@ -156,6 +156,6 @@
   </div>
   <div class="foot-base"><span>© 2026 Forge and PM Tracker</span><span>Screens show sample data.</span></div>
 </div></footer>
-<script src="../assets/site.js?v=20261109a"></script>
+<script src="../assets/site.js?v=20261224b"></script>
 </body>
 </html>
