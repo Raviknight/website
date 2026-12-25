@@ -1,4 +1,4 @@
-// Builds the pricing page from data/pricing.json. Edit prices with tools/price_editor.py.
+// Builds the pricing page from data/pricing.json. Edit prices in Vendor Studio (Forge repository), page "Website prices".
 // Set from the visitor's currency once the prices load.
 let money = (n) => "$" + n.toLocaleString("en-US", {
   minimumFractionDigits: Number.isInteger(n) ? 0 : 2,

@@ -15,7 +15,7 @@ No license or customer data belongs in this repo. It is public.
 
 ## Changing prices
 
-Double-click `tools/edit-prices.bat`. Edit, press Save, then Publish. Prices live in `data/pricing.json`, and the pricing page reads them when it loads. On another PC, clone this repo and press "Pull latest prices" first.
+Open Vendor Studio (in the Forge repository) and go to **Website prices**. Edit, press Save, then Publish. Prices live in `data/pricing.json`, and the pricing page reads them when it loads. On another PC, clone this repo and press "Pull latest prices" first.
 
 ## Rebuilding the PDFs
 
