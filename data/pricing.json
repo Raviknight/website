@@ -46,7 +46,7 @@
     "plans": [
       {
         "name": "Core",
-        "price": 25,
+        "price": 75,
         "summary": "Runs a job from quote to invoice.",
         "includes": [
           "Quotes, sales orders and invoicing",
@@ -59,7 +59,7 @@
       },
       {
         "name": "Complete",
-        "price": 40,
+        "price": 120,
         "summary": "Adds what regulated shops usually need.",
         "includes": [
           "Everything in Core",
@@ -75,33 +75,27 @@
     "modules": [
       {
         "name": "Change Control",
-        "price": 5,
+        "price": 10,
         "unit": "",
         "summary": "Engineering and document change notices"
       },
       {
         "name": "Quality",
-        "price": 5,
+        "price": 10,
         "unit": "",
         "summary": "Ballooning, IGS, gages and calibration"
       },
       {
         "name": "Document Control",
-        "price": 5,
+        "price": 10,
         "unit": "",
         "summary": "Controlled documents, stored files and the form designer"
       },
       {
         "name": "Advanced Scheduling",
-        "price": 5,
+        "price": 10,
         "unit": "",
         "summary": "The machine scheduling board"
-      },
-      {
-        "name": "Shop Floor",
-        "price": 5,
-        "unit": "terminal",
-        "summary": "Documents and drawings at the terminal, downtime reasons and scrap at the machine, and wall boards"
       },
       {
         "name": "Maintenance",
@@ -117,7 +111,7 @@
     "plans": [
       {
         "name": "Core",
-        "extra": 0,
+        "extra": 2,
         "summary": "Runs your PM program and keeps its records.",
         "includes": [
           "PMs, checklists and reusable templates",
@@ -134,7 +128,7 @@
       },
       {
         "name": "Complete",
-        "extra": 2,
+        "extra": 5,
         "summary": "Adds planning, stock and cost reports.",
         "includes": [
           "Everything in Core",
@@ -150,19 +144,19 @@
     "tiers": [
       {
         "up_to": 15,
-        "price": 6
+        "price": 12
       },
       {
         "up_to": 50,
-        "price": 5
+        "price": 11
       },
       {
         "up_to": 100,
-        "price": 4
+        "price": 10
       },
       {
         "up_to": 250,
-        "price": 3
+        "price": 9
       }
     ]
   }
